@@ -1,3 +1,16 @@
+# Aktualizacja: 2026-11-07 — harmonogramy 11/2026 i tryb ciemny
+
+Ta sekcja zastępuje stan poniżej w zakresie lokalizacji i ostatniej publikacji.
+
+- Repozytoria przeniesiono na `D:\Dev\z-onedrive\0_SKUTECZNY.MARKETING\KLIENCI\SCPIP 2025\Strona WWW\PROJEKTY.SCPIP.PL\` (`projektyscpip`, `projekty-epartner`, `epartner` obok siebie). Ścieżki z `C:\Users\piotr\OneDrive\...` poniżej są historyczne. Eksporter używa ścieżek względnych; staging tej aktualizacji: `..\PLIKI DO WGRANIA`.
+- Dodano 5 harmonogramów na listopad 2026: DDD, freeDOM, Praktykant, ZWROTNICA Katowice i Ruda. Brak obu Stref Transformacji. DDD, freeDOM, Praktykant i ZWROTNICA Katowice mają oznaczenie WYDRUK TESTOWY — opublikowano jak w październiku i zgłoszono użytkownikowi.
+- Adresy: biura katowickie i siedziba SCPIP = ul. Mikołowska 20, 40-067 Katowice (sprawdzone). Decyzja użytkownika: biura w Rudzie Śląskiej zostają przy ul. Solidarności 5/9; ujednolicono brakujące „/9” w ZWROTNICY Ruda. Siedziba EPARTNER w Tychach (dane rejestrowe) bez zmian.
+- Tryb ciemny: w SCPIP (`css/styles.css`) menu miało jasny tekst na jasnofioletowym tle, a linki były domyślnie granatowe; w epartnerze (`scripts/export-epartner.ps1`) zmienne `--text`/`--surface` i kolory nagłówków nie zmieniały się z motywem. Poprawiono oba miejsca oraz nagłówki i stopkę w wysokim kontraście epartnera. Automatyczny test kontrastu (Edge headless, 4 tryby × strona główna i deklaracja, z otwartym panelem) — 0 błędów po zmianie na obu stronach. To nie jest pełny audyt WCAG.
+- SCPIP `main` = `ffece6a78ff3441e498d4ede4089a0a5c3e14b36`; Pages `42311778118` i Sync `42311778744` — success. Projekty epartner `bedd793`, Pages `42311811938` — success. Apex bez zmian (`1609aae`). SHA-256 wszystkich 5 PDF zgodne z produkcją (DDD także na epartner).
+- Lokalne targety po publikacji wyrównane do origin/main i czyste. Nie powtarzać importu listopadowych PDF.
+
+---
+
 # Aktualizacja końcowa: 2026-10-13 — harmonogramy i adres biura
 
 Ta sekcja zastępuje wcześniejszy stan poniżej; starsze informacje o backupach pozostają ważne.
