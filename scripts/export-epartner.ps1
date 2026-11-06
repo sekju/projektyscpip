@@ -608,6 +608,74 @@ body[data-theme="high-contrast"] .documents a {
   border-color: #ffff00;
 }
 
+body[data-theme="high-contrast"] h1,
+body[data-theme="high-contrast"] h2,
+body[data-theme="high-contrast"] h3 {
+  color: #000000;
+}
+
+body[data-theme="high-contrast"] .site-footer {
+  background: #000000;
+}
+
+body[data-theme="high-contrast"] .site-footer h2,
+body[data-theme="high-contrast"] .site-footer h3 {
+  color: #ffffff;
+}
+
+body[data-theme="high-contrast"] .site-footer a {
+  color: #ffff00;
+}
+
+/* Tryb ciemny: zmienne epartnera musza podazac za motywem, inaczej
+   sekcje z ciemnym tlem dostaja ciemny tekst (styles.css SCPIP). */
+body[data-theme="dark"] {
+  --text: #eeeeee;
+  --muted: #c9d6d2;
+  --surface: #121212;
+  --surface-muted: #1e1e1e;
+  --border: #555555;
+  --primary-color: #7fe0cf;
+}
+
+body[data-theme="dark"] h1,
+body[data-theme="dark"] h2,
+body[data-theme="dark"] h3,
+body[data-theme="dark"] h4 {
+  color: #7fe0cf;
+}
+
+body[data-theme="dark"] a {
+  color: #7fe0cf;
+}
+
+body[data-theme="dark"] a:hover {
+  color: #c2f3ea;
+}
+
+body[data-theme="dark"] .documents a {
+  background: #121212;
+  color: #e6f7f3;
+  border-left-color: #7fe0cf;
+}
+
+body[data-theme="dark"] .site-footer {
+  background: #0b2925;
+}
+
+body[data-theme="dark"] .site-footer h2,
+body[data-theme="dark"] .site-footer h3,
+body[data-theme="dark"] .site-footer p,
+body[data-theme="dark"] .site-footer address,
+body[data-theme="dark"] .site-footer strong,
+body[data-theme="dark"] .site-footer a {
+  color: #ffffff;
+}
+
+body[data-theme="dark"] .skip-link {
+  color: #111111;
+}
+
 .panel-toggle-btn {
   width: 68px;
   height: 68px;
