@@ -1,3 +1,12 @@
+# Korekta zasad: 2026-11-20 — podmiana bez archiwum
+
+Ta decyzja użytkownika zastępuje wcześniejszy opis archiwizacji w tej sesji. Podmiana oznacza wymianę pliku pod dotychczasowym adresem, bez publikowania poprzedniej wersji, dodatkowego linku, daty ani numeru wersji. Inaczej tylko na wyraźne żądanie użytkownika. Zasadę zapisano w AGENTS.md i docs/nazewnictwo_dokumentow.md; obowiązuje także przy użyciu starszego skilla.
+
+Usunięto PDF wersja_001 i wpis w spisie. Przywrócono pierwotny opis oraz komentarz linku listopadowego Praktykanta. Aktualny PDF wersja 003 pozostaje bez zmian i jest bajtowo zgodny ze źródłem. HTML i spis porównano z acf5b0c po normalizacji końców linii: zgodne. Eksport/check epartner poprawne, bez zmian merytorycznych. Brak nowych procesów i backupów; istniejące nieśledzone pliki zachowane. Agent Luna wykonuje wyłącznie odczyt zgodności poprawki.
+
+Stan publikacji przed tą korektą: 614aad1 był online, z niepożądanym archiwum. Bieżący commit korekty na main wymaga udanych Pages/Sync oraz sprawdzenia HTML, bieżącego PDF i odpowiedzi 404 archiwum; końcowy raport sesji podaje wynik. Nie odtwarzać archiwum ani dopisków przy kolejnych podmianach.
+
+---
 # Aktualizacja: 2026-11-20 — podmiana harmonogramu Praktykant
 
 - Cel wykonany: podmieniono listopadowy harmonogram Praktykant pod dotychczasowym adresem na wersję 003 z 19.11.2026. Źródło: `ZZZ_PLIKI_DO_DODANIA/2026.11.20/PRAKTYKANT_harmonogram_form_wsparcia_112026.pdf`; oryginał zachowany. Użytkownik potwierdził, że chodzi o podmianę.

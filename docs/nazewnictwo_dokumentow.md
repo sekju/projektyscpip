@@ -89,7 +89,12 @@ W `aria-label` **nie wolno** używać skrótów — czytnik ekranu odczyta je do
   </div>
   ```
 
+## Podmiana istniejącego dokumentu — decyzja użytkownika z 20.11.2026
+
+Podmiana oznacza wyłącznie wymianę pliku pod dotychczasową nazwą i adresem. Nie dodawaj archiwalnego pliku ani linku, numeru wersji, daty aktualizacji ani dopisku w tekście linku lub `aria-label`. Nie zmieniaj HTML, komentarza ani spisu plików przy samej podmianie. Wyjątkiem jest niezbędna korekta rozmiaru/formatu w istniejącym opisie, jeśli te dane się zmieniły. Starszy plik pozostaje wyłącznie w historii Git; nie publikuj jego kopii. Nowy harmonogram na inny miesiąc jest nowym dokumentem, nie podmianą. Inne postępowanie wymaga wyraźnego żądania użytkownika. Ta reguła ma pierwszeństwo przed ogólnymi instrukcjami dodawania dokumentów i skillem `update-harmonogramy`.
 ## Procedura Aktualizacji
+
+Poniższe kroki dotyczą dodawania nowych dokumentów; podmiana podlega regule powyżej.
 1. Skopiuj/przenieś plik do `docs/` z nową nazwą.
 2. Zaktualizuj ścieżki w `index.html` do `docs/nowa_nazwa.ext`.
 3. Dodaj komentarz nad linkiem z datą aktualizacji i oryginalną nazwą.
