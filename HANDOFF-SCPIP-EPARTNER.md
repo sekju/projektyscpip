@@ -1,3 +1,14 @@
+# Aktualizacja: 2026-11-20 — podmiana harmonogramu Praktykant
+
+- Cel wykonany: podmieniono listopadowy harmonogram Praktykant pod dotychczasowym adresem na wersję 003 z 19.11.2026. Źródło: `ZZZ_PLIKI_DO_DODANIA/2026.11.20/PRAKTYKANT_harmonogram_form_wsparcia_112026.pdf`; oryginał zachowany. Użytkownik potwierdził, że chodzi o podmianę.
+- Poprzednia wersja 001 zachowana jako `docs/Praktykant_KAT-harmonogram_form_wsparcia_11_2026_wersja_001.pdf` z osobnym linkiem archiwalnym. Aktualny PDF zachował nazwę kanoniczną. Oba mają 213 KB. Nowy dokument nadal zawiera oznaczenie WYDRUK TESTOWY; zgłoszono użytkownikowi.
+- SCPIP main: commit treści `614aad1b9db560b44d4991e2620f45104bb1f2b6`. Pages `44745939379` i Sync `44745939957`: success. Produkcyjny HTML zawiera aktualizację 19.11.2026; aktualny i archiwalny PDF pobrano z produkcji i potwierdzono SHA-256 zgodne z lokalnymi plikami.
+- epartner: eksport/check poprawne, brak zmian merytorycznych po normalizacji BOM/EOL. Lokalne pliki odtworzono bajtowo z HEAD dopiero po potwierdzeniu tej zgodności. Zdalny apex nadal `1609aae`, projekty nadal `bedd793`; nie wymagają nowego wdrożenia. Produkcyjna strona projektów HTTP 200. Dokumenty DDD zgodne bajtowo ze źródłem.
+- Kontrole: treść i render pierwszej strony PDF, zgodność kopii źródłowej i archiwum, linki/rozmiary/aria-label/spis, diff --check, Edge headless 1280 i 390 px (widoczność linku, brak overflow i błędów JS). To nie jest audyt WCAG.
+- Pozostawiono istniejące nieśledzone `.agents/`, `docs/UPLOAD/`, `docs/rozliczenie-2026-04-09.md`, `fixes/`, `tmp/`. Render zadania: `tmp/pdfs/praktykant-20261120.png`. Brak działających procesów zadania. Agent Luna wykonał wyłącznie wąski odczyt, bez mutacji i commit/push.
+- Następne zadanie: sprawdzić aktualny Git i nowe polecenie użytkownika. Nie powtarzać importu tej wersji, nie przywracać starych stashów. Wcześniejsze braki danych dostępności biur pozostają opisane poniżej. Ten handoff stanowi osobny commit dokumentacyjny.
+
+---
 # Aktualizacja: 2026-11-07 — harmonogramy 11/2026 i tryb ciemny
 
 Ta sekcja zastępuje stan poniżej w zakresie lokalizacji i ostatniej publikacji.
