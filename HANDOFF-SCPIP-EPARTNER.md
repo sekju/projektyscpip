@@ -1,3 +1,15 @@
+# 12.12.2026 — harmonogramy grudniowe
+
+Opublikowano pięć dokumentów z wiadomości „harmonogramy 12/2026” z 2 grudnia. Oryginały zachowano w `ZZZ_PLIKI_DO_DODANIA/2026.12-pliki/`. Zestaw obejmuje obie Zwrotnice, freeDOM, Praktykanta i Drogę do domu. Cztery PDF-y mają oznaczenie „WYDRUK TESTOWY” (wszystkie poza Zwrotnicą w Rudzie Śląskiej). Nadawca nie załączył harmonogramów Stref Transformacji.
+
+- SCPIP na `main`, commit treści `4aac08d876d2b34a58aec00207d2e449221def1f`. Pages 48978143012 i synchronizacja 48978144698 zakończone sukcesem. Sprawdzono publiczny HTML i pobrano pięć PDF-ów. Każdy jest bajtowo zgodny z oryginałem.
+- Projekty epartner na `main`, commit automatu `cad0aa1fb974057dde349bcc9d56241bdfaf9a96`, Pages 48978180240 zakończone sukcesem. Produkcyjny HTML udostępnia grudniowy PDF DDD. SHA-256 pobranego pliku na obu domenach wynosi `2e7d19c9b1d6f17e47a35c7c0f97f665de69a345dae886f80663669040ea261c`. Repozytorium apex pozostało na `1609aae`.
+- Zweryfikowano pierwsze strony PDF, miesiące, numery projektów, rozmiary, przypisanie do sekcji i opisy linków. Eksport i check wykonano w izolowanych kopiach w systemowym katalogu tymczasowym. Porównano SHA-256 wszystkich dokumentów DDD. Edge przy 390 i 1280 px pokazał wszystkie nowe linki bez błędów JavaScript.
+- Lokalny checkout projektów epartner zaktualizowano przez fast-forward. Wcześniejsze nieśledzone pliki SCPIP zachowano. Agent Luna wykonał tylko inwentaryzację. Brak procesów publikacji do wznowienia.
+- Przy następnej aktualizacji sprawdzić nowe wiadomości i stan Git. Nie powtarzać importu tych pięciu załączników. Ewentualne korekty tego samego miesiąca podmieniać pod istniejącym adresem zgodnie z AGENTS.md.
+
+---
+
 # Korekta zasad: 2026-11-20 — podmiana bez archiwum
 
 Ta decyzja użytkownika zastępuje wcześniejszy opis archiwizacji w tej sesji. Podmiana oznacza wymianę pliku pod dotychczasowym adresem, bez publikowania poprzedniej wersji, dodatkowego linku, daty ani numeru wersji. Inaczej tylko na wyraźne żądanie użytkownika. Zasadę zapisano w AGENTS.md i docs/nazewnictwo_dokumentow.md; obowiązuje także przy użyciu starszego skilla.
